@@ -1,0 +1,136 @@
+Use the same base structure for every project. Each prompt below is used to Meta image generation.
+
+---
+
+### 1. General Store Management System
+```text
+Create a Pinterest-style project cover image:
+- bold title at the top: "General Store Management System"
+- modern 3D illustration showing a storefront, computer dashboard, barcode, and package
+- small tech stack text near the bottom: "Python, Django, MSSQL, HTML, CSS"
+- one solid background color (teal or navy)
+- clean, minimal, modern design with minimum empty spaces
+- image width and height both between 700 and 1000 pixels
+```
+
+### 2. Image Classification using MobileNetV2
+```text
+Create a Pinterest-style project cover image:
+- bold title at the top: "Image Classification using MobileNetV2"
+- modern 3D illustration showing a browser window with thumbnails, a cat icon, a banana icon, and a car icon
+- small tech stack text near the bottom: "TensorFlow, Django, Python, HTML"
+- one solid background color (blue or purple)
+- clean, minimal, modern design with minimum empty spaces
+- image width and height both between 700 and 1000 pixels
+```
+
+### 3. Music Recommendation System
+```text
+Create a Pinterest-style project cover image:
+- bold title at the top: "Music Recommendation System"
+- modern 3D illustration showing headphones, music notes, a phone/music app, and a heart
+- small tech stack text near the bottom: "Python, Pandas, NLTK, Sklearn"
+- one solid background color (dark green or deep blue)
+- clean, minimal, modern design with minimum empty spaces
+- image width and height both between 700 and 1000 pixels
+```
+
+### 4. Amazon Sales Dataset Visualizations
+```text
+Create a Pinterest-style project cover image:
+- bold title at the top: "Amazon Sales Dataset Visualizations"
+- modern 3D illustration showing a bar chart, pie chart, line chart, and data dashboard
+- small tech stack text near the bottom: "Python, Pandas, Matplotlib, Google Colab"
+- one solid background color (teal or dark blue)
+- clean, minimal, modern design with minimum empty spaces
+- image width and height both between 700 and 1000 pixels
+```
+
+### 5. IMDB Dataset Visualizations
+```text
+Create a Pinterest-style project cover image:
+- bold title at the top: "IMDB Dataset Visualizations"
+- modern 3D illustration showing a movie clapperboard, histogram, scatter plot, and film reel
+- small tech stack text near the bottom: "Pandas, Matplotlib, Google Colab"
+- one solid background color (denim blue)
+- clean, minimal, modern design with minimum empty spaces
+- image width and height both between 700 and 1000 pixels
+```
+
+### 6. CVUR Portal
+```text
+Create a Pinterest-style project cover image:
+- bold title at the top: "CVUR Portal"
+- modern 3D illustration showing a review form, university building, analytics chart, and shield/check
+- small tech stack text near the bottom: "React, Vite, Redux Toolkit, Express.js, MongoDB, JWT, Chart.js"
+- one solid background color (orange or blue-green)
+- clean, minimal, modern design with minimum empty spaces
+- image width and height both between 700 and 1000 pixels
+```
+
+### 7. Blog App
+```text
+Create a Pinterest-style project cover image:
+- bold title at the top: "Blog App"
+- modern 3D illustration showing a blog page, pencil, upload/cloud icon, and comments bubble
+- small tech stack text near the bottom: "React, Vite, Redux Toolkit, Express.js, MongoDB"
+- one solid background color (lavender or soft blue)
+- clean, minimal, modern design with minimum empty spaces
+- image width and height both between 700 and 1000 pixels
+```
+
+### 8. Quizify
+```text
+Create a Pinterest-style project cover image:
+- bold title at the top: "Quizify"
+- modern 3D illustration showing a quiz paper, pencil, check marks, and trophy
+- small tech stack text near the bottom: "Laravel, Blade, SQLite, Vite"
+- one solid background color (orange or blue)
+- clean, minimal, modern design with minimum empty spaces
+- image width and height both between 700 and 1000 pixels
+```
+
+### 9. Split Smart App
+```text
+Create a Pinterest-style project cover image:
+- bold title at the top: "Split Smart App"
+- modern 3D illustration showing a wallet/coins, group split icon, receipt/list, and smartphone
+- small tech stack text near the bottom: "Flutter, Supabase, Dart"
+- one solid background color (green or teal)
+- clean, minimal, modern design with minimum empty spaces
+- image width and height both between 700 and 1000 pixels
+```
+
+### 10. Multiplication Mastery
+```text
+Create a Pinterest-style project cover image:
+- bold title at the top: "Multiplication Mastery"
+- modern 3D illustration showing numbers/flashcards, a calculator, and a trophy
+- small tech stack text near the bottom: "Flutter, Dart"
+- one solid background color (purple or blue)
+- clean, minimal, modern design with minimum empty spaces
+- image width and height both between 700 and 1000 pixels
+```
+
+### 11. Real-Time Student Task Tracker App
+```text
+Create a Pinterest-style project cover image:
+- bold title at the top: "Real-Time Student Task Tracker App"
+- modern 3D illustration showing a clipboard, clock, student/teacher icon, and checklist
+- small tech stack text near the bottom: "Flutter, Node.js, Supabase"
+- one solid background color (navy or charcoal)
+- clean, minimal, modern design with minimum empty spaces
+- image width and height both between 700 and 1000 pixels
+```
+
+### 12. Let’s Go Ride-Sharing App
+```text
+Create a Pinterest-style project cover image:
+- bold title at the top: "Let’s Go Ride-Sharing App"
+- modern 3D illustration showing a car, map pin, smartphone ride request, and driver icon
+- small tech stack text near the bottom: "Flutter, Firebase/Supabase, Node.js, Express, PostgreSQL"
+- one solid background color (teal, blue, or green)
+- clean, minimal, modern design with minimum empty spaces
+- image width and height both between 700 and 1000 pixels
+```
+generate all the images 1 by 1
